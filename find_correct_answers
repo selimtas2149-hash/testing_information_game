@@ -1,0 +1,36 @@
+answer=int(input("what time did malazgilt happen? "))
+while True:
+    if answer==1071:
+        for i in range(3):
+            print("well done")
+        break
+    else:
+        print("sorry your answer is wrong but you can try again")
+        answer=int(input("what time did malazgilt happen? "))
+
+
+
+
+anwer2=input("what is lanugage of nijerya")
+while True:
+    if anwer2=='english':
+        for i in range(4):
+            print("perfect")
+        break
+    else:
+        print("sorry your answer is wrong but you can try again")
+        anwer2=input("what is lanugage of nijerya")
+
+
+
+
+anwer3=int(input("what is result of this ' if x**2-x+1=0 what is x**3' "))
+while True:
+    match anwer3:
+        case -1:
+            for i in range(4):
+                print("good job")
+            break
+        case _:
+            print("don't sorry  you can try again")
+            anwer3=int(input("what is result of this ' if x**2-x+1=0 what is x**3' "))
